@@ -1,0 +1,31 @@
+###GET
+GET http://127.0.0.1:8000/clientes
+
+###POST
+POST http://127.0.0.1:8000/clientes
+content-type: application/json
+
+{
+    "dni": 56546546, 
+    "nombre": "Exe",
+    "apellido": "Mendoza",
+    "direccion": "Bolivia",
+    "telefono": "7888799879"
+}
+
+
+###PUT 
+PUT http://127.0.0.1:8000/clientes/3
+content-type: application/json
+
+{
+    "dni": 56546546, 
+    "nombre": "Naza",
+    "apellido": "Mansilla",
+    "direccion": "Blablabla",
+    "telefono": "3804949234"
+}
+
+###DELETE
+
+DELETE http://127.0.0.1:8000/clientes/4
